@@ -1,1 +1,16 @@
 Planificar el diseño y construcción de la solución.
+
+Usos
+El tipo de ventilador más conocido se utiliza para la ventilación o para aumentar la velocidad del aire en un espacio habitado, básicamente para refrescar.nota 1​ Por esta razón, es un elemento muy utilizado en climas cálidos.
+
+
+Un ventilador de piso. En países como Argentina, este tipo de ventilador es llamado «turboventilador»,nota 2​ porque, además del giro de la hélice central, se produce independientemente el giro de la parrilla frontal.
+Como máquinas de transporte, los ventiladores se usan principalmente para producir un flujo de gases de un punto a otro. Dicho flujo se puede utilizar como soporte para transportar otras sustancias u otros materiales como ocurre en la fluidización en la que partículas sólidas (cenizas, polvos, basuras, etc.) se mueven suspendidas en una corriente de un fluido.[cita requerida]
+
+También de forma secundaria, se utiliza el ventilador para asistir a un intercambiador de calor con funciones de disipador o de radiador, con el fin de aumentar la transferencia de calor entre sólido y aire o entre fluidos que interactúan. Un ejemplo de esto son los evaporadores y condensadores en los sistemas de refrigeración por aire, en los que un ventilador mejora la eficiencia de la transmisión entre el refrigerante y el aire ambiente. Otro ejemplo muy actual, son los conocidos como coolers o ventiladores de las computadoras. Aunque de pequeño tamaño, cumplen las mismas funciones, mejorando la transmisión entre un componente electrónico y una pieza, generalmente de aluminio o cobre, llamada radiador, para así disipar el calor producido por el paso de la corriente eléctrica.[[cita requerida](https://es.wikipedia.org/wiki/Wikipedia:Verificabilidad)]
+
+Los equipos de acondicionamiento de [aire](https://es.wikipedia.org/wiki/Aire) conocidos como unidades de tratamiento del aire, disponen de uno o dos ventiladores centrífugos para hacer circular el aire a través de la unidad y de la red de conductos que distribuye el aire tratado en una edificación o en un proceso industrial.[[cita requerida](https://es.wikipedia.org/wiki/Wikipedia:Verificabilidad)]
+
+También utilizan un ventilador, generalmente centrífugo, los quemadores de las calderas de combustibles, tanto líquidos como gaseosos, para aportar el aire necesario a la combustión y facilitar la mezcla combustible-comburente en el interior del hogar.[[cita requerida](https://es.wikipedia.org/wiki/Wikipedia:Verificabilidad)]
+
+Los dispositivos de ventilación utilizados en lugares en los que se requiere más ventilación que la natural proporcionada por los huecos de fachadas, son ventiladores que extraen el aire viciado y provocan la entrada de aire fresco por «depresión», o bien, impulsan aire fresco y evacuan el aire viciado por «sobrepresión». Aunque más caro, es más eficaz utilizar ambos sistemas simultáneamente, sobre todo si el aire se distribuye mediante bocas de entrada y salida en cada local.[[cita requerida](https://es.wikipedia.org/wiki/Wikipedia:Verificabilidad)].
